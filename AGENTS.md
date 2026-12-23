@@ -3,7 +3,7 @@
 
 This repository is the published Linkzly SDK for Android. If you are an AI coding agent adding it to someone's app, read this before you write code.
 
-**SDK version:** 1.0.9
+**SDK version:** 1.0.11
 
 ## Install
 
@@ -11,7 +11,7 @@ Use this exactly as it is written. The README's Installation section has the ful
 
 ```kotlin
 dependencies {
-    implementation("com.github.Linkzly:linkzly-android-sdk:1.0.9")
+    implementation("com.github.Linkzly:linkzly-android-sdk:1.0.11")
 }
 ```
 
